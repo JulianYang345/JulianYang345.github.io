@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Julian Yang | Software, Computer Vision &amp; Data Systems</title>
+  <meta name="description" content="Julian Yang, Information Technology graduate (Pradita University). Industrial data pipelines, computer vision research, VR and iOS experiences.">
+  <meta name="theme-color" content="#17392f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Julian Yang | Software, Computer Vision &amp; Data Systems">
+  <meta property="og:description" content="Industrial ETL middleware, Tekken 8 action recognition, VR heritage tour, smart parking and iOS prototypes.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2317392f'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='35' fill='%23efe9dc'%3EJ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="header">
+  <a class="wordmark" href="#home" aria-label="Julian Yang home">Julian Yang<span class="wordmark-dot">.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="nav-cv" href="assets/Julian_Yang_CV.pdf" download>Download CV</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-copy">
+      <p class="availability"><span class="dot" aria-hidden="true"></span>Open to MLOps/DevOps, AI/ML &amp; iOS roles</p>
+      <h1>I get models and apps from <em>notebook to production.</em></h1>
+      <p class="intro">I’m Julian Yang, an Information Technology graduate from Pradita University. I shipped Tangie’s model and Azure services to the App Store, and built an industrial data pipeline that runs a live factory line.</p>
+      <div class="hero-actions">
+        <a class="button" href="#work">View selected work</a>
+        <a class="button ghost" href="assets/Julian_Yang_CV.pdf" download>Download CV</a>
+        <a class="quiet-link" href="https://github.com/JulianYang345" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>App Store</dt><dd>Tangie, live</dd></div>
+        <div><dt>IEEE</dt><dd>co-authored paper</dd></div>
+        <div><dt>2025–26</dt><dd>industry &amp; internship work</dd></div>
+      </dl>
+    </div>
+    <figure class="hero-art">
+      <div class="portrait"><img src="assets/julian-new.jpg" alt="Portrait of Julian Yang" width="744" height="996" fetchpriority="high"></div>
+      <figcaption><strong>Julian Yang</strong><span>Information Technology · Pradita University</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- RECOGNITION -->
+  <ul class="recognition" aria-label="Highlights">
+    <li><strong>Published</strong> IEEE Xplore, 2024</li>
+    <li><strong>2 registered copyrights</strong> Disciplined Parking and ReservoPark Manager</li>
+    <li><strong>3rd place</strong> National web development competition (UMKMPintar)</li>
+    <li><strong>Internship</strong> Kemenag VR tour, Aug 2025 – Feb 2026</li>
+  </ul>
+
+  <!-- WORK -->
+  <section id="work" class="work section">
+    <div class="section-heading">
+      <div><p class="eyebrow">SELECTED WORK</p><h2>Six projects, <em>in detail.</em></h2></div>
+      <p>Click any image to enlarge it.</p>
+    </div>
+
+    <!-- 0 Tangie (featured) -->
+    <section class="project featured" aria-labelledby="tangie-h">
+      <header class="project-head">
+        <div class="project-meta"><span>01 / MLOPS &amp; IOS · APPLE DEVELOPER ACADEMY, CHALLENGE 7</span><span>Nov 2026 · Live on the App Store</span></div>
+        <h3 id="tangie-h">Getting a sign-language coach from notebook to App Store.</h3>
+        <p class="project-name">Tangie · Team NiHORAS! <span class="role">MLOps: model delivery and Azure services</span></p>
+        <p class="lede">An iPhone app and App Clip that coaches first-time hearing visitors of Deaf-run cafes toward a first hello in BISINDO, with every sign performed by Deaf baristas. The sign model runs on the phone; an Azure service adds a short coach tip. Shown to about 200 visitors at the exhibition.</p>
+        <div class="tags"><span>Swift</span><span>SwiftUI</span><span>Core ML</span><span>MediaPipe</span><span>Vapor</span><span>Docker</span><span>Azure Container Apps</span><span>Azure OpenAI</span><span>PostgreSQL</span><span>GitHub Actions</span></div>
+        <p class="actions"><a class="button" href="https://apps.apple.com/id/app/tangie/id6834005899" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
+      </header>
+      <dl class="stats">
+        <div><dt>~200</dt><dd>visitors at the exhibition</dd></div>
+        <div><dt>0</dt><dd>video frames leave the phone</dd></div>
+        <div><dt>1.47 s</dt><dd>p95 coach-tip latency, from 2.16 s</dd></div>
+        <div><dt>6</dt><dd>probe runs with rules fixed in advance</dd></div>
+      </dl>
+      <div class="case-grid">
+        <div><h4>The challenge</h4><p>Judge a signed phrase on the phone, in real time, and explain what to fix, against a fixed exhibition date. Privacy came first: no video or landmarks could be sent anywhere.</p></div>
+        <div><h4>What I owned</h4><p>Everything on the model-to-user path: Core ML export with a versioned manifest and a train/serve parity check, on-device scoring, the coach-tip service on Azure, the Docker image and registry, versioned Container Apps releases with rollback, a PostgreSQL event store, secrets and budget alerts, the staging runbook, and the evaluation probe. I also refactored SwiftUI screens over a run of pull requests before handing the front end to a teammate; the tech lead revised that work.</p></div>
+        <div><h4>Outcome</h4><p>Published on the App Store and used by visitors at the exhibition, who left plenty of feedback. The Azure setup was written down step by step so a teammate could take it over, and did.</p></div>
+      </div>
+      <div class="gallery g-phones g-four">
+        <a href="assets/tangie-1.jpg" data-caption="Onboarding: a first interaction at the cafe"><img src="assets/tangie-1.jpg" alt="Tangie onboarding screen with the axolotl mascot offering two basic phrases" width="460" height="1000" loading="lazy"></a>
+        <a href="assets/tangie-2.jpg" data-caption="Phrase library, grouped by situation"><img src="assets/tangie-2.jpg" alt="Tangie phrase library with demo videos grouped into basic phrases and drink modifications" width="460" height="1000" loading="lazy"></a>
+        <a href="assets/tangie-3.jpg" data-caption="Phrase detail: demo video, written steps, practice"><img src="assets/tangie-3.jpg" alt="Tangie phrase detail screen for Normal sugar with a demo video and written steps" width="460" height="1000" loading="lazy"></a>
+        <a href="assets/tangie-4.jpg" data-caption="Show-the-barista card for when the sign is forgotten"><img src="assets/tangie-4.jpg" alt="Tangie full-screen text card reading I want to order, to show the barista" width="460" height="1000" loading="lazy"></a>
+      </div>
+      <div class="diagram-wrap">
+        <svg class="arch" viewBox="0 0 1020 440" role="img" aria-labelledby="tg-t tg-d" xmlns="http://www.w3.org/2000/svg">
+          <title id="tg-t">Tangie system architecture and delivery path</title>
+          <desc id="tg-d">On the iPhone, camera frames go through MediaPipe, a normaliser and a 48-frame window into a Core ML model, which produces a score band. Only sign ids and probabilities go to a Vapor API on Azure Container Apps, which asks Azure OpenAI for a short coach tip and stores events in PostgreSQL. A pull request runs CI, builds a Docker image, pushes it to a container registry and deploys to Container Apps; the model ships as a versioned release with a checksum manifest.</desc>
+          <defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5b574c"/></marker></defs>
+          <g font-family="Inter, Arial, sans-serif">
+            <rect x="8" y="8" width="1004" height="128" rx="10" fill="#e8efe9"/>
+            <text x="22" y="30" font-size="12" font-weight="600" letter-spacing="1" fill="#17392f">ON THE IPHONE · WORKS OFFLINE</text>
+            <rect x="8" y="152" width="1004" height="128" rx="10" fill="#f3ece0"/>
+            <text x="22" y="174" font-size="12" font-weight="600" letter-spacing="1" fill="#a8601f">TANGIE API · AZURE</text>
+            <rect x="8" y="296" width="1004" height="128" rx="10" fill="#eceae3"/>
+            <text x="22" y="318" font-size="12" font-weight="600" letter-spacing="1" fill="#5b574c">DELIVERY</text>
+          </g>
+          <g stroke="#5b574c" stroke-width="1.6" fill="none" marker-end="url(#ah2)">
+            <path d="M200 80 H220"/><path d="M400 80 H420"/><path d="M600 80 H620"/><path d="M800 80 H820"/>
+            <path d="M910 108 V200"/>
+            <path d="M820 228 H800"/>
+            <path d="M910 256 V268 H510 V256" stroke-dasharray="5 4"/>
+            <path d="M200 368 H220"/><path d="M400 368 H420"/><path d="M600 368 H620"/>
+          </g>
+          <g font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#5b574c">
+            <text x="900" y="156" text-anchor="end">sign ids + probabilities only</text>
+            <text x="640" y="286">events</text>
+            <text x="826" y="248" font-size="10.5">tip ≤ 12 words</text>
+            <text x="1000" y="416" text-anchor="end">model + videos ship as versioned release assets</text>
+          </g>
+          <g font-family="Inter, Arial, sans-serif" text-anchor="middle">
+            <g><rect x="20" y="52" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="110" y="76" font-size="14" font-weight="600" fill="#17392f">Front camera</text><text x="110" y="95" font-size="11.5" fill="#5b574c">frames stay on device</text></g>
+            <g><rect x="220" y="52" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="310" y="76" font-size="14" font-weight="600" fill="#17392f">MediaPipe</text><text x="310" y="95" font-size="11.5" fill="#5b574c">hands + body pose</text></g>
+            <g><rect x="420" y="52" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="510" y="76" font-size="14" font-weight="600" fill="#17392f">Normaliser</text><text x="510" y="95" font-size="11.5" fill="#5b574c">48-frame window</text></g>
+            <g><rect x="620" y="52" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="710" y="76" font-size="14" font-weight="600" fill="#17392f">Core ML model</text><text x="710" y="95" font-size="11.5" fill="#5b574c">TCN, 1.9M parameters</text></g>
+            <g><rect x="820" y="52" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="910" y="76" font-size="14" font-weight="600" fill="#17392f">Score band</text><text x="910" y="95" font-size="11.5" fill="#5b574c">“Kerja bagus” · “Hampir!”</text></g>
+
+            <g><rect x="420" y="200" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#a8601f"/><text x="510" y="224" font-size="14" font-weight="600" fill="#a8601f">Event tracker</text><text x="510" y="243" font-size="11.5" fill="#5b574c">PostgreSQL</text></g>
+            <g><rect x="620" y="200" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#a8601f"/><text x="710" y="224" font-size="14" font-weight="600" fill="#a8601f">Azure OpenAI</text><text x="710" y="243" font-size="11.5" fill="#5b574c">one-sentence coach tip</text></g>
+            <g><rect x="820" y="200" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#a8601f"/><text x="910" y="224" font-size="14" font-weight="600" fill="#a8601f">Tangie API</text><text x="910" y="243" font-size="11.5" fill="#5b574c">Vapor · Container Apps</text></g>
+
+            <g><rect x="20" y="340" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#5b574c"/><text x="110" y="364" font-size="14" font-weight="600" fill="#2c2923">Pull request + CI</text><text x="110" y="383" font-size="11.5" fill="#5b574c">iOS · Server · ML</text></g>
+            <g><rect x="220" y="340" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#5b574c"/><text x="310" y="364" font-size="14" font-weight="600" fill="#2c2923">Docker image</text><text x="310" y="383" font-size="11.5" fill="#5b574c">multi-stage, non-root</text></g>
+            <g><rect x="420" y="340" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#5b574c"/><text x="510" y="364" font-size="14" font-weight="600" fill="#2c2923">Container registry</text><text x="510" y="383" font-size="11.5" fill="#5b574c">tagged releases</text></g>
+            <g><rect x="620" y="340" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#5b574c"/><text x="710" y="364" font-size="14" font-weight="600" fill="#2c2923">Container Apps</text><text x="710" y="383" font-size="11.5" fill="#5b574c">rollback = older tag</text></g>
+            <g><rect x="820" y="340" width="180" height="56" rx="6" fill="#f8f5ed" stroke="#5b574c" stroke-dasharray="5 4"/><text x="910" y="364" font-size="14" font-weight="600" fill="#2c2923">Model release</text><text x="910" y="383" font-size="11.5" fill="#5b574c">Core ML + sha256 manifest</text></g>
+          </g>
+        </svg>
+      </div>
+      <h4 class="table-title">How I tested the coach-tip service</h4>
+      <p class="table-note">Each run sent 36 synthetic requests to the staging server. The seven pass/fail rules were written before the first run. Timings were measured from a laptop, not a phone.</p>
+      <div class="table-scroll">
+        <table class="probe">
+          <thead><tr><th></th><th>Run 4</th><th>Run 5</th><th>Run 6</th></tr></thead>
+          <tbody>
+            <tr><th>p95 latency</th><td>2,163 ms</td><td>1,540 ms</td><td>1,471 ms</td></tr>
+            <tr><th>AI tips used (of 36)</th><td>14</td><td>27</td><td>26</td></tr>
+            <tr><th>Tips over 12 words / 90 characters</th><td>0</td><td>0</td><td>0</td></tr>
+            <tr><th>Tips that drop a measured problem</th><td>0 of 20</td><td>2 of 29</td><td>1 of 28</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Run 6 failed one rule (1 of 28 tips dropped a measured problem). The plan had already decided that case: keep the current image for the exhibition and skip a further run.</p>
+    </section>
+
+    <!-- 1 Middleware -->
+    <article class="project">
+      <header class="project-head">
+        <div class="project-meta"><span>02 / DATA ENGINEERING</span><span>Sep – Dec 2025 · Deployed</span></div>
+        <h3>Legacy systems. Modern possibilities.</h3>
+        <p class="project-name">Industrial Middleware · IVS <span class="role">IT Data Analyst &amp; Developer Intern</span></p>
+        <p class="lede">An ETL bridge that streams live production data from a Windows XP PLC environment into SQL Server, without disrupting factory operations.</p>
+        <div class="tags"><span>Python</span><span>SQL Server</span><span>VBScript</span><span>RSLinx</span><span>Batch</span><span>Task Scheduler</span></div>
+      </header>
+      <div class="case-grid">
+        <div><h4>The challenge</h4><p>Extract production data from a Windows XP virtual machine while preserving data integrity across working shifts.</p></div>
+        <div><h4>What I built</h4><p>A VBScript captures RSLinx snapshots; a Windows 10 Python agent processes them; SQL MERGE operations upsert the results. Shift-based logic filters stagnant sensor values.</p></div>
+        <div><h4>Outcome</h4><p>A deployed bridge between the legacy production environment and a modern database.</p></div>
+      </div>
+      <div class="diagram-wrap">
+        <svg class="arch" viewBox="0 0 1020 670" role="img" aria-labelledby="arch-t arch-d" xmlns="http://www.w3.org/2000/svg">
+          <title id="arch-t">Legacy PLC to SQL Server data pipeline</title>
+          <desc id="arch-d">A scheduled snapshot job on the legacy Windows XP host publishes a workbook snapshot to a network share. A scheduled job on a Windows 10 host reads it, applies shift, batch and stuck-data logic, and upserts into SQL Server, spooling to CSV if the database is unreachable.</desc>
+          <defs>
+            <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5b574c"/></marker>
+          </defs>
+          <!-- lane guides -->
+          <g stroke="#cbc4b3" stroke-width="1.5" stroke-dasharray="4 6">
+            <line x1="130" y1="62" x2="130" y2="650"/><line x1="380" y1="62" x2="380" y2="650"/>
+            <line x1="630" y1="62" x2="630" y2="650"/><line x1="880" y1="62" x2="880" y2="650"/>
+          </g>
+          <!-- lane headers -->
+          <g font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">
+            <rect x="20" y="8" width="220" height="54" rx="6" fill="#6d4c7d"/><text x="130" y="31">Legacy PLC host</text><text x="130" y="49" font-weight="400" font-size="12">Windows XP VM</text>
+            <rect x="270" y="8" width="220" height="54" rx="6" fill="#2f6a8f"/><text x="380" y="40">Network share</text>
+            <rect x="520" y="8" width="220" height="54" rx="6" fill="#1f7a68"/><text x="630" y="31">Ingestion host</text><text x="630" y="49" font-weight="400" font-size="12">Windows 10</text>
+            <rect x="770" y="8" width="220" height="54" rx="6" fill="#a8601f"/><text x="880" y="40">SQL Server</text>
+          </g>
+          <!-- arrows -->
+          <g stroke="#5b574c" stroke-width="1.6" fill="none" marker-end="url(#ah)">
+            <path d="M130 156 V180"/>
+            <path d="M240 208 H380 V260"/>
+            <path d="M630 396 V420"/>
+            <path d="M630 476 V500"/>
+            <path d="M380 316 V448 H520" stroke-dasharray="5 4"/>
+            <path d="M740 528 H880 V580"/>
+            <path d="M630 556 V580" stroke-dasharray="5 4"/>
+            <path d="M740 608 H770" stroke-dasharray="5 4"/>
+          </g>
+          <g font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#5b574c">
+            <text x="390" y="395">reads snapshot</text>
+            <text x="640" y="572">DB down</text>
+            <text x="745" y="600" font-size="10">flush</text>
+          </g>
+          <!-- steps -->
+          <g font-family="Inter, Arial, sans-serif" text-anchor="middle">
+            <g><rect x="20" y="100" width="220" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="130" y="124" font-size="14" font-weight="600" fill="#17392f">1  Scheduled trigger</text><text x="130" y="143" font-size="11.5" fill="#5b574c">Task Scheduler · lock + retries</text></g>
+            <g><rect x="20" y="180" width="220" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="130" y="204" font-size="14" font-weight="600" fill="#17392f">2  Snapshot live workbook</text><text x="130" y="223" font-size="11.5" fill="#5b574c">VBScript · SaveCopyAs via COM</text></g>
+            <g><rect x="270" y="260" width="220" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="380" y="284" font-size="14" font-weight="600" fill="#17392f">3  Publish snapshot</text><text x="380" y="303" font-size="11.5" fill="#5b574c">temp file → rename + .ok marker</text></g>
+            <g><rect x="520" y="340" width="220" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="630" y="364" font-size="14" font-weight="600" fill="#17392f">4  Scheduled trigger</text><text x="630" y="383" font-size="11.5" fill="#5b574c">skips if a run is in progress</text></g>
+            <g><rect x="520" y="420" width="220" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="630" y="444" font-size="14" font-weight="600" fill="#17392f">5  Read snapshot</text><text x="630" y="463" font-size="11.5" fill="#5b574c">Python · pandas · waits for .ok</text></g>
+            <g><rect x="520" y="500" width="220" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="630" y="524" font-size="14" font-weight="600" fill="#17392f">6  Apply business logic</text><text x="630" y="543" font-size="11.5" fill="#5b574c">shift · batch reset · stuck data</text></g>
+            <g><rect x="770" y="580" width="220" height="56" rx="6" fill="#f8f5ed" stroke="#17392f"/><text x="880" y="604" font-size="14" font-weight="600" fill="#17392f">7  Upsert records</text><text x="880" y="623" font-size="11.5" fill="#5b574c">MERGE or INSERT, per table</text></g>
+            <g><rect x="520" y="580" width="220" height="56" rx="6" fill="#f8f5ed" stroke="#a8601f" stroke-dasharray="5 4"/><text x="630" y="604" font-size="14" font-weight="600" fill="#a8601f">Spool to CSV</text><text x="630" y="623" font-size="11.5" fill="#5b574c">flushed on next successful run</text></g>
+          </g>
+        </svg>
+      </div>
+    </article>
+
+    <!-- 2 Tekken -->
+    <article class="project">
+      <header class="project-head">
+        <div class="project-meta"><span>03 / COMPUTER VISION · FINAL-YEAR THESIS</span><span>May 2025 – Aug 2026</span></div>
+        <h3>Making complex gameplay legible.</h3>
+        <p class="project-name">Tekken 8 Player-Action Detection <span class="role">AI / Computer Vision Researcher</span></p>
+        <p class="lede">A visual-only research prototype that identifies 16 selected Bryan Fury moves from recorded gameplay, with no game memory access or modification.</p>
+        <div class="tags"><span>YOLO11</span><span>OC-SORT</span><span>YOLO11l-Pose</span><span>ST-GCN++</span><span>PyTorch / MMAction2</span><span>OpenCV</span><span>Tkinter</span></div>
+      </header>
+      <dl class="stats">
+        <div><dt>73.53%</dt><dd>Strict Top-1 accuracy</dd></div>
+        <div><dt>78.13%</dt><dd>Event-level Top-1 accuracy</dd></div>
+        <div><dt>510</dt><dd>skeleton windows, 17 classes</dd></div>
+        <div><dt>12.36</dt><dd>FPS on 29.97-FPS footage</dd></div>
+      </dl>
+      <div class="case-grid">
+        <div><h4>The challenge</h4><p>Similar poses, player overlap and abrupt side-switches make fast gameplay hard to interpret from video alone.</p></div>
+        <div><h4>What I built</h4><p>A modular pipeline: a custom YOLO11m player detector, OC-SORT tracking, YOLO11l-Pose for skeletons, and ST-GCN++ for classification. I also built a custom Tkinter annotation tool to create the dataset.</p></div>
+        <div><h4>Evaluation</h4><p>Internal end-to-end evaluation on the 102 validation windows of my own dataset. This is an offline research prototype, not a real-time system: 12.36 FPS against 29.97-FPS footage.</p></div>
+      </div>
+      <div class="gallery g-3">
+        <a href="assets/tekken-match.jpg" data-caption="Recognized move (f,b+2) overlaid on tournament footage"><img src="assets/tekken-match.jpg" alt="Tekken 8 match with the recognized move f,b+2 labelled for each player" width="1600" height="899" loading="lazy"></a>
+        <a href="assets/tekken-pose.jpg" data-caption="Pipeline output: player boxes, skeletons and action labels"><img src="assets/tekken-pose.jpg" alt="Tekken 8 gameplay with player detection boxes and skeletal pose tracking" width="1200" height="660" loading="lazy"></a>
+        <a href="assets/tekken-eval.jpg" data-caption="Evaluation snapshot"><img src="assets/tekken-eval.jpg" alt="Evaluation snapshot showing 16 target moves, 510 skeleton windows and 12.36 FPS" width="1600" height="740" loading="lazy"></a>
+        <a href="assets/tekken-annotator.jpg" data-caption="Custom Tkinter move-annotation tool"><img src="assets/tekken-annotator.jpg" alt="Custom Tkinter annotation tool used to label Tekken move sequences" width="1600" height="899" loading="lazy"></a>
+      </div>
+    </article>
+
+    <!-- 3 Borobudur -->
+    <article class="project">
+      <header class="project-head">
+        <div class="project-meta"><span>04 / SPATIAL COMPUTING</span><span>Aug 2025 – Feb 2026</span></div>
+        <h3>Heritage, explored in a new dimension.</h3>
+        <p class="project-name">Virtual Borobudur Tour · Kemenag <span class="role">VR Unity Developer &amp; Project Lead (Intern)</span></p>
+        <p class="lede">A Unity VR experience that brings Borobudur into an interactive spatial environment, built during my internship at Kementerian Agama Bimas Buddha.</p>
+        <div class="tags"><span>Unity</span><span>C#</span><span>VR</span><span>Meta Quest</span><span>KatVR</span></div>
+      </header>
+      <div class="case-grid">
+        <div><h4>Context</h4><p>I led a small team building the tour from the ground up in Unity.</p></div>
+        <div><h4>What I built</h4><p>I designed the VR movement systems and core interactions, and contributed to integration and testing on Meta Quest with a KatVR treadmill.</p></div>
+        <div><h4>Foundation</h4><p>The environment supports further asset integration and environmental storytelling.</p></div>
+      </div>
+      <div class="gallery g-b">
+        <a href="assets/borobudur-unity.jpg" data-caption="Borobudur environment in the Unity editor"><img src="assets/borobudur-unity.jpg" alt="Borobudur temple environment in the Unity editor" width="1600" height="902" loading="lazy"></a>
+        <a href="assets/borobudur-vr.jpg" data-caption="Testing the tour on Meta Quest with a KatVR treadmill"><img src="assets/borobudur-vr.jpg" alt="A tester wearing a Meta Quest headset on a KatVR treadmill" width="818" height="1400" loading="lazy"></a>      </div>
+    </article>
+
+    <!-- 4 Parking -->
+    <article class="project">
+      <header class="project-head">
+        <div class="project-meta"><span>05 / COMPUTER VISION &amp; IOT</span><span>Jan 2024 – Jun 2025</span></div>
+        <h3>Intelligence beyond the screen.</h3>
+        <p class="project-name">Smart Parking System <span class="role">AI Engineer / IoT Engineer</span></p>
+        <p class="lede">Real-time camera analysis meets connected hardware to assess parking precision and manage available spaces.</p>
+        <div class="tags"><span>Python</span><span>YOLOv5</span><span>TensorFlow / Keras</span><span>OpenCV</span><span>C++</span><span>Blynk</span></div>
+      </header>
+      <div class="case-grid">
+        <div><h4>The challenge</h4><p>No suitable datasets existed for parking-accuracy detection, so a custom dataset and classification model had to be built from scratch.</p></div>
+        <div><h4>What I built</h4><p>Camera and IoT integration with a reservation system, a basement locking mechanism, and duration-based price calculation.</p></div>
+        <div><h4>Outcome</h4><p>Two registered copyrights: <a href="https://hakcipta.dgip.go.id/legal/c/ZGJjNjhjMDJjOGIxYWI2YTJiZDRjZjE1MzVkN2Q0YjE=" target="_blank" rel="noopener noreferrer">Disciplined Parking</a> (EC002025119173, Aug 2025) and <a href="https://hakcipta.dgip.go.id/legal/c/NTUzMDE2MTg5Y2MyMTY0NzIwN2NlZmFhMzNlNTliZjQ=" target="_blank" rel="noopener noreferrer">ReservoPark Manager</a> (EC002025060956, Jun 2025). Competed in GEMASTIK XVII and featured in a Tangerang newspaper.</p></div>
+      </div>
+      <div class="gallery g-4">
+        <a href="assets/parking-model.jpg" data-caption="Physical parking miniature with connected electronics"><img src="assets/parking-model.jpg" alt="Physical smart parking miniature with multiple parking spaces" width="1400" height="787" loading="lazy"></a>
+        <a href="assets/parking-rig.jpg" data-caption="Prototype rig with camera, sensors and live detection on the laptop"><img src="assets/parking-rig.jpg" alt="Parking prototype with camera, servo and a laptop running detection" width="1400" height="933" loading="lazy"></a>
+        <a href="assets/parking-detect.jpg" data-caption="Custom-trained detector classifying parked cars"><img src="assets/parking-detect.jpg" alt="Detection boxes with confidence scores over four toy cars in parking spaces" width="493" height="1000" loading="lazy"></a>
+        <a href="assets/parking-news.jpg" data-caption="Local newspaper coverage of the project"><img src="assets/parking-news.jpg" alt="Newspaper page headlined Tampilkan Smart Parkir dan Smart Glass Privacy" width="562" height="1000" loading="lazy"></a>
+      </div>
+    </article>
+
+    <!-- 5 Pocket Sanctuary -->
+    <article class="project">
+      <header class="project-head">
+        <div class="project-meta"><span>06 / IMMERSIVE IOS</span><span>2026</span></div>
+        <h3>A small space to set things down.</h3>
+        <p class="project-name">Pocket Sanctuary · Apple Developer Academy @ BINUS <span class="role">iOS Developer</span></p>
+        <p class="lede">An immersive iOS prototype inspired by the refuge of a bonfire: a moment to breathe, reflect, release and rebuild.</p>
+        <div class="tags"><span>Swift</span><span>SwiftUI</span><span>SpriteKit</span><span>UIKit</span><span>AVFoundation</span><span>CoreMotion</span><span>Combine</span></div>
+      </header>
+      <div class="case-grid">
+        <div><h4>The experience</h4><p>Four moments (Ignition, Reflection, Release, Rebuild) guide a short pause from daily pressure.</p></div>
+        <div><h4>What I built</h4><p>As technical developer, I turned the concept into microphone input, motion sensing, haptics, audio and interactive visual feedback.</p></div>
+        <div><h4>Beyond code</h4><p>I also contributed to research, ideation, user flows, prototyping and concept testing.</p></div>
+      </div>
+      <div class="gallery g-phones">
+        <a href="assets/pocket-1.jpg" data-caption="Reflection: speak what weighs on you"><img src="assets/pocket-1.jpg" alt="Pocket Sanctuary reflection screen with a knight beside a bonfire and a Release button" width="460" height="1000" loading="lazy"></a>
+        <a href="assets/pocket-2.jpg" data-caption="Release: cast it into the flames"><img src="assets/pocket-2.jpg" alt="Pocket Sanctuary release screen with a burden note over a bonfire" width="460" height="1000" loading="lazy"></a>
+        <a href="assets/pocket-3.jpg" data-caption="Rebuild: rest by the fire"><img src="assets/pocket-3.jpg" alt="Pocket Sanctuary rebuild screen with a resting message" width="460" height="1000" loading="lazy"></a>
+      </div>
+    </article>
+  </section>
+
+  <!-- EARLIER WORK -->
+  <section id="more" class="earlier section">
+    <div class="section-heading"><div><p class="eyebrow">MORE WORK</p><h2>Prototypes &amp; <em>earlier work.</em></h2></div><p>2024 – 2026</p></div>
+
+    <article class="mini">
+      <div class="mini-text">
+        <div class="project-meta"><span>GAME PROTOTYPE · ACADEMY CHALLENGE 6</span><span>Work in progress</span></div>
+        <h3>Defiant Pulse</h3>
+        <p class="project-name">Solo developer</p>
+        <p>A fighting-game prototype built on one question: what if losing doesn’t mean the fight is over? Against an overwhelming opponent you fall, then choose to stand again through a rhythmic heartbeat. Each revival costs strength, but the progress you made stays.</p>
+        <p>The build became its own lesson in perseverance. AI-generated sprites were inconsistent and Blender-rendered sprites looked stuttery, so I moved to a live 3D character in Unity inside a stylised 2D environment. It is still raw: one punch and one kick so far.</p>
+        <div class="tags"><span>Unity</span><span>C#</span><span>Blender</span><span>Mixamo</span></div>
+      </div>
+      <div class="gallery g-3">
+        <a href="assets/defiant-2.jpg" data-caption="The arena: live 3D fighters in front of a painted backdrop"><img src="assets/defiant-2.jpg" alt="Two 3D fighters facing each other in a ruined gothic arena under a red sky" width="800" height="446" loading="lazy"></a>
+        <a href="assets/defiant-3.jpg" data-caption="Revival: tap when the rings meet"><img src="assets/defiant-3.jpg" alt="Heartbeat revival screen with two rings and the prompt Tap when the rings meet" width="800" height="448" loading="lazy"></a>
+        <a href="assets/defiant-1.jpg" data-caption="Main menu"><img src="assets/defiant-1.jpg" alt="Defiant Pulse main menu beside an anatomical heart drawing" width="800" height="446" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article class="mini">
+      <div class="mini-text">
+        <div class="project-meta"><span>AR EDUCATION · ACADEMY CHALLENGE 5</span><span>Team project</span></div>
+        <h3>AntAR</h3>
+        <p class="project-name">iOS &amp; AR Developer (logic)</p>
+        <p>An educational AR game that teaches children aged 10–12 how an infrared sensor works. The player uses a UFO with infrared sensors to help an ant that lost its antenna get home.</p>
+        <p>I built the game logic: the infrared sensor behaviour, how the UFO fires its laser and follows the track, and the surrounding app code. The Reality Composer scenes were a teammate’s work.</p>
+        <div class="tags"><span>RealityKit</span><span>ARKit</span><span>SwiftUI</span><span>Combine</span><span>ECS</span></div>
+      </div>
+      <div class="gallery g-phones">
+        <a href="assets/antar-2.jpg" data-caption="Title screen"><img src="assets/antar-2.jpg" alt="AntAR title screen with a fallen ant and a UFO" width="496" height="1000" loading="lazy"></a>
+        <a href="assets/antar-1.jpg" data-caption="Explaining the infrared beam in AR"><img src="assets/antar-1.jpg" alt="AntAR scene with a UFO over a track and a caption about infrared light" width="497" height="1000" loading="lazy"></a>
+        <a href="assets/antar-3.jpg" data-caption="Adjusting the number of infrared sensors (bystanders blurred)"><img src="assets/antar-3.jpg" alt="AntAR sensor panel with an infrared activation bar showing a detected line" width="486" height="1000" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article class="mini">
+      <div class="mini-text">
+        <div class="project-meta"><span>WEB PLATFORM · 2024</span><span>3rd place, national competition</span></div>
+        <h3>UMKMPintar</h3>
+        <p class="project-name">Web Developer</p>
+        <p>A web platform to register, list and connect MSMEs across Indonesia, with networking and event listings. Built with a team; it placed 3rd in a national web development competition.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+      </div>
+      <div class="gallery g-2">
+        <a href="assets/umkm-1.jpg" data-caption="UMKMPintar landing page"><img src="assets/umkm-1.jpg" alt="UMKMPintar about page" width="994" height="452" loading="lazy"></a>
+        <a href="assets/umkm-2.jpg" data-caption="Searchable MSME directory"><img src="assets/umkm-2.jpg" alt="UMKMPintar MSME directory with search and categories" width="996" height="452" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article class="mini">
+      <div class="mini-text">
+        <div class="project-meta"><span>MACHINE LEARNING · 2025</span></div>
+        <h3>Early detection of mental health signals with LLMs</h3>
+        <p class="project-name">Machine Learning Engineer</p>
+        <p>Fine-tuned DistilBERT-multilingual, XLM-RoBERTa and mBERT on a labeled dataset to flag early signs of depression, anxiety and stress in written statements. The hardest part was separating closely related classes such as depression and suicidal ideation.</p>
+        <div class="tags"><span>Python</span><span>PyTorch</span><span>HuggingFace</span><span>Pandas</span></div>
+      </div>
+      <div class="gallery g-2">
+        <a href="assets/llm-1.jpg" data-caption="Dataset sources and text-length distribution"><img src="assets/llm-1.jpg" alt="Charts of data collection by source and distribution of text lengths" width="896" height="355" loading="lazy"></a>
+        <a href="assets/llm-2.jpg" data-caption="Model explanation for a sample prediction"><img src="assets/llm-2.jpg" alt="Token-level explanation of a model prediction" width="896" height="377" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article class="mini">
+      <div class="mini-text">
+        <div class="project-meta"><span>IOT · SEP 2024 – JAN 2025</span><span>IFFINA, ICE BSD</span></div>
+        <h3>Smart Wardrobe</h3>
+        <p class="project-name">Project Lead · Pradita University × Lexica &amp; Blum</p>
+        <p>Led a cross-disciplinary team to deliver a smart-wardrobe prototype that opens by smartphone and Google Assistant. I coordinated timelines with the design partners and presented the working prototype at the exhibition.</p>
+        <div class="tags"><span>C++</span><span>Blynk</span><span>Google Assistant</span><span>IFTTT</span><span>Adafruit IO</span></div>
+      </div>
+      <div class="gallery g-2 g-tall">
+        <a href="assets/wardrobe-poster.jpg" data-caption="The wardrobe at the exhibition"><img src="assets/wardrobe-poster.jpg" alt="Smart wardrobe prototype beside the exhibition poster" width="417" height="785" loading="lazy"></a>
+        <a href="assets/wardrobe-build.jpg" data-caption="Working on the mechanism"><img src="assets/wardrobe-build.jpg" alt="Working on the wardrobe mechanism" width="418" height="785" loading="lazy"></a>
+      </div>
+    </article>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="experience section">
+    <div class="section-heading"><div><p class="eyebrow">EXPERIENCE &amp; EDUCATION</p><h2>Where the work <em>happened.</em></h2></div></div>
+    <ol class="timeline">
+      <li><span class="when">Mar – Dec 2026</span><div><h4>Learner, iOS &amp; MLOps · Apple Developer Academy @ BINUS</h4><p>Seven product challenges. Technical developer on Pocket Sanctuary (digital wellbeing), AntAR (AR education logic), Defiant Pulse (solo Unity prototype) and Tangie (MLOps and Azure, live on the App Store); designer on a guided-baking redesign. Also contributed to field research, ideation, user flows and concept testing.</p></div></li>
+      <li><span class="when">Aug 2025 – Feb 2026</span><div><h4>VR Unity Developer &amp; Project Lead (Intern) · Kementerian Agama</h4><p>Led a small team building the Virtual Borobudur Tour for Meta Quest and KatVR. Ran in parallel with the IVS internship: full days at IVS, and the remote-work days in the university computer lab with the team.</p></div></li>
+      <li><span class="when">Sep – Dec 2025</span><div><h4>IT Data Analyst &amp; Developer Intern · PT Idea Vision Solusindo</h4><p>Lead developer on three industrial automation projects, from architecture to on-site deployment: the legacy PLC middleware, an offline face and license-plate recognition pipeline, and a Flutter Pallet ID Recognizer with on-device OCR.</p></div></li>
+      <li><span class="when">May 2025 – Aug 2026</span><div><h4>Bachelor’s thesis · Pradita University</h4><p>Computer vision research on visual-only action recognition in Tekken 8.</p></div></li>
+      <li><span class="when">Jan 2024 – Jun 2025</span><div><h4>IoT &amp; AI Developer · Pradita University</h4><p>Smart Parking System: two registered copyrights, GEMASTIK XVII, newspaper coverage.</p></div></li>
+      <li><span class="when">Sep 2024 – Jan 2025</span><div><h4>Project Lead · Smart Wardrobe (Pradita × Lexica &amp; Blum)</h4><p>Led the team behind a smart-wardrobe prototype shown at IFFINA, ICE BSD.</p></div></li>
+      <li><span class="when">Dec 2023 – Jul 2024</span><div><h4>Junior Backend Developer Intern · Can Ngopi</h4><p>Built a Laravel and MySQL stock-management app with real-time dashboards, replacing manual tracking.</p></div></li>
+      <li><span class="when">Jan – Mar 2024</span><div><h4>Freelance Data Scientist</h4><p>Python data pipeline and charts for a paper published in IEEE Xplore.</p></div></li>
+      <li><span class="when">2022 – 2026</span><div><h4>B.IT, Information Technology · Pradita University</h4><p>GPA 3.67 / 4.00. Full-tuition scholarship recipient (100%).</p></div></li>
+    </ol>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div>
+      <p class="eyebrow">ABOUT</p>
+      <h2>Curiosity, with <em>craft.</em></h2>
+    </div>
+    <div class="about-content">
+      <p class="large-copy">I enjoy working where disciplines meet: turning complex data into useful systems, and technical ideas into experiences people can interact with.</p>
+      <p>My work spans industrial data pipelines, visual action recognition, connected hardware, virtual environments and iOS prototypes. Across these projects I’ve contributed as a developer, researcher and team lead.</p>
+      <div class="expertise">
+        <div><h4>Systems &amp; data</h4><p>Python · SQL Server · ETL · IoT</p></div>
+        <div><h4>Vision &amp; research</h4><p>PyTorch · OpenCV · YOLO · Action recognition</p></div>
+        <div><h4>Interactive experiences</h4><p>Swift · SwiftUI · UIKit · ARKit · RealityKit · SpriteKit · Unity · C#</p></div>
+      </div>
+      <div class="expertise cert">
+        <div><h4>Certifications</h4><p>Google Cloud Computing Foundations (2025) · Python &amp; Statistics for Financial Analysis, Coursera / HKUST (2025) · Scientific Computing with Python, freeCodeCamp (2023)</p></div>
+        <div><h4>Languages</h4><p>Indonesian (native) · English (C1) · Mandarin (spoken)</p></div>
+      </div>
+      <div class="research-note">
+        <span class="eyebrow">INTELLECTUAL PROPERTY &amp; PUBLICATION</span>
+        <ul class="ip">
+          <li><a href="https://hakcipta.dgip.go.id/legal/c/ZGJjNjhjMDJjOGIxYWI2YTJiZDRjZjE1MzVkN2Q0YjE=" target="_blank" rel="noopener noreferrer"><strong>Disciplined Parking</strong></a> · Registered copyright EC002025119173 · Aug 2025<br>YOLOv5 model that detects whether a vehicle is inside or outside parking lines, for real-time violation and slot-availability alerts.</li>
+          <li><a href="https://hakcipta.dgip.go.id/legal/c/NTUzMDE2MTg5Y2MyMTY0NzIwN2NlZmFhMzNlNTliZjQ=" target="_blank" rel="noopener noreferrer"><strong>ReservoPark Manager</strong></a> · Registered copyright EC002025060956 · Jun 2025<br>Smart-parking management system with reservation, occupancy-duration billing and automated basement access control.</li>
+        </ul>
+        <p>Python data analysis for <em>The Effects of IT Strategy on Higher Education Institutions</em>, co-authored and published in IEEE Xplore.</p>
+        <a href="https://ieeexplore.ieee.org/abstract/document/10923778" target="_blank" rel="noopener noreferrer">View publication</a>
+        <a href="https://github.com/JulianYang345/python_universities_dataAnalyst" target="_blank" rel="noopener noreferrer">View research code</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section">
+    <p class="eyebrow">LET’S CONNECT</p>
+    <h2>Good work starts with a <em>conversation.</em></h2>
+    <a class="email" href="mailto:Julianyang345@gmail.com">Julianyang345@gmail.com</a>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/julianyangdev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/JulianYang345" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="assets/Julian_Yang_CV.pdf" download>Download CV</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a class="wordmark" href="#home">Julian Yang.</a>
+  <span>© 2026 Julian Yang</span>
+  <a href="#home">Back to top</a>
+</footer>
+
+<dialog id="lightbox" aria-label="Image viewer">
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" aria-label="Previous image">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-nav lb-next" aria-label="Next image">›</button>
+</dialog>
+
+<script>
+(function () {
+  var dlg = document.getElementById('lightbox');
+  if (!dlg || !dlg.showModal) return;
+  var img = dlg.querySelector('img'), cap = dlg.querySelector('figcaption');
+  var items = [], idx = 0;
+  function show(i) {
+    idx = (i + items.length) % items.length;
+    var a = items[idx], thumb = a.querySelector('img');
+    img.src = a.getAttribute('href');
+    img.alt = thumb ? thumb.alt : '';
+    cap.textContent = a.dataset.caption || '';
+    dlg.classList.toggle('single', items.length < 2);
+  }
+  document.querySelectorAll('.gallery a').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      items = Array.prototype.slice.call(a.parentNode.querySelectorAll('a'));
+      show(items.indexOf(a));
+      dlg.showModal();
+    });
+  });
+  dlg.querySelector('.lb-close').addEventListener('click', function () { dlg.close(); });
+  dlg.querySelector('.lb-prev').addEventListener('click', function () { show(idx - 1); });
+  dlg.querySelector('.lb-next').addEventListener('click', function () { show(idx + 1); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+})();
+</script>
+</body>
+</html>

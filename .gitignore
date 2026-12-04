@@ -1,0 +1,19 @@
+# Private working notes: never publish
+CLAUDE.md
+NOTES.md
+PROJECTS.md
+CV-REWRITE.md
+.claude/
+.DS_Store
+
+# The web page is the portfolio; the 8 MB PDF is not published
+assets/Julian_Yang_Portfolio.pdf
+
+# Old or consent-restricted images: keep on disk, never publish
+assets/julian.jpg
+assets/borobudur-team.jpg
+assets/tekken.jpg
+assets/parking.jpg
+assets/borobudur.jpg
+assets/pocket.jpg
+assets/middleware.jpg
