@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Julian Yang | Software, Computer Vision &amp; Data Systems</title>
-  <meta name="description" content="Julian Yang, Information Technology graduate (Pradita University). Industrial data pipelines, computer vision research, VR and iOS experiences.">
+  <title>Julian Yang | MLOps, Azure &amp; iOS Developer</title>
+  <meta name="description" content="Julian Yang, Information Technology graduate (Pradita University). MLOps and Azure delivery for Tangie (live on the App Store), iOS and AR prototypes, industrial data pipelines and computer vision research.">
   <meta name="theme-color" content="#17392f">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Julian Yang | Software, Computer Vision &amp; Data Systems">
-  <meta property="og:description" content="Industrial ETL middleware, Tekken 8 action recognition, VR heritage tour, smart parking and iOS prototypes.">
+  <meta property="og:title" content="Julian Yang | MLOps, Azure &amp; iOS Developer">
+  <meta property="og:description" content="Tangie on the App Store, Azure and Core ML delivery, industrial ETL middleware, Tekken 8 action recognition, VR and iOS prototypes.">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2317392f'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='35' fill='%23efe9dc'%3EJ%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
   <section class="hero" id="home">
     <div class="hero-copy">
       <p class="availability"><span class="dot" aria-hidden="true"></span>Open to MLOps/DevOps, AI/ML &amp; iOS roles</p>
-      <h1>I get models and apps from <em>notebook to production.</em></h1>
+      <h1>I get trained models and apps <em>running for real users.</em></h1>
       <p class="intro">I’m Julian Yang, an Information Technology graduate from Pradita University. I took Tangie’s on-device model to the App Store and set up its Azure environment, and built an industrial data pipeline that runs a live factory line.</p>
       <div class="hero-actions">
         <a class="button" href="#work">View selected work</a>
@@ -73,7 +73,7 @@
     <section class="project featured" aria-labelledby="tangie-h">
       <header class="project-head">
         <div class="project-meta"><span>01 / MLOPS &amp; IOS · APPLE DEVELOPER ACADEMY, CHALLENGE 7</span><span>Nov 2026 · Live on the App Store</span></div>
-        <h3 id="tangie-h">Getting a sign-language coach from notebook to App Store.</h3>
+        <h3 id="tangie-h">Getting a sign-language coach from model to App Store.</h3>
         <p class="project-name">Tangie · Team NiHORAS! <span class="role">MLOps: model-to-app delivery, Azure set-up and the AI coach tip</span></p>
         <p class="lede">An iPhone app and App Clip that coaches first-time hearing visitors of Deaf-run cafes toward a first hello in BISINDO, with every sign performed by Deaf baristas. The sign model runs on the phone; an Azure service adds a short coach tip. Shown to about 200 visitors at the exhibition.</p>
         <div class="tags"><span>Swift</span><span>SwiftUI</span><span>Core ML</span><span>MediaPipe</span><span>Vapor</span><span>Docker</span><span>Azure Container Apps</span><span>Azure OpenAI</span><span>PostgreSQL</span></div>
@@ -89,6 +89,11 @@
         <div><h4>The challenge</h4><p>Judge a signed phrase on the phone, in real time, and explain what to fix, against a fixed exhibition date. Privacy came first: no video or landmarks could be sent anywhere.</p></div>
         <div><h4>What I did</h4><p>I took the trained model from checkpoint to phone: Core ML export, the versioned model manifest, a train/serve parity check, on-device scoring and the app’s model seam. I set up and ran the Azure staging environment through to the final iteration (container registry, Container Apps, Azure OpenAI, a PostgreSQL event store, secrets and budget alerts), and wrote its runbook. I also wrote the AI coach-tip prompt, designed the evaluation probe and ran its first four rounds, and refactored much of the SwiftUI revamp before handing the front end to the tech lead, who revised it.</p></div>
         <div><h4>Outcome</h4><p>Published on the App Store and used by visitors at the exhibition, who left plenty of feedback. The Azure setup was written down step by step, so a teammate could run a release from it when needed.</p></div>
+      </div>
+      <div class="case-grid">
+        <div><h4>What I learned</h4><p>Tangie was my first time with MLOps and the cloud; I started with none of it. What made it click: a registry is the warehouse that stores images, and the container app starts containers from them. I built images on my own Mac and pushed them, so I never had to send the whole repository to the cloud. I kept everything in one resource group, with budget alerts at 50, 80 and 100%, so deleting it would stop the cost.</p></div>
+        <div><h4>A shortcut and its cost</h4><p>To get the first deploy running I switched on the registry’s admin user, a shared password nobody rotates, because a managed identity (Azure vouches for the app, no password) was not set up yet. I knew it was the weaker option and wrote down why. Secrets had a similar limit: I stored the OpenAI key in a Key Vault, but the plan we were on could not reference the vault, so I set the app’s secret directly by command line.</p></div>
+        <div><h4>What I measured</h4><p>While setting it up I timed the API from my laptop: the first request to a cold container took about 9.5 s, and later requests took 0.05 to 0.4 s. It taught me to measure cold and warm requests separately.</p></div>
       </div>
       <div class="gallery g-phones g-four">
         <a href="assets/tangie-1.jpg" data-caption="Onboarding: a first interaction at the cafe"><img src="assets/tangie-1.jpg" alt="Tangie onboarding screen with the axolotl mascot offering two basic phrases" width="460" height="1000" loading="lazy"></a>
@@ -296,18 +301,18 @@
         <div class="project-meta"><span>06 / IMMERSIVE IOS</span><span>2026</span></div>
         <h3>A small space to set things down.</h3>
         <p class="project-name">Pocket Sanctuary · Apple Developer Academy @ BINUS <span class="role">iOS Developer</span></p>
-        <p class="lede">An immersive iOS prototype inspired by the refuge of a bonfire: a moment to breathe, reflect, release and rebuild.</p>
+        <p class="lede">An immersive iOS prototype inspired by the refuge of a bonfire: a moment to breathe, reflect, release and close in calm.</p>
         <div class="tags"><span>Swift</span><span>SwiftUI</span><span>SpriteKit</span><span>UIKit</span><span>AVFoundation</span><span>CoreMotion</span><span>Combine</span></div>
       </header>
       <div class="case-grid">
-        <div><h4>The experience</h4><p>Four moments (Ignition, Reflection, Release, Rebuild) guide a short pause from daily pressure.</p></div>
+        <div><h4>The experience</h4><p>Four moments (Ignition, Reflection, Release, Resolution) guide a short pause from daily pressure.</p></div>
         <div><h4>What I built</h4><p>As technical developer, I turned the concept into microphone input, motion sensing, haptics, audio and interactive visual feedback.</p></div>
         <div><h4>Beyond code</h4><p>I also contributed to research, ideation, user flows, prototyping and concept testing.</p></div>
       </div>
       <div class="gallery g-phones">
         <a href="assets/pocket-1.jpg" data-caption="Reflection: speak what weighs on you"><img src="assets/pocket-1.jpg" alt="Pocket Sanctuary reflection screen with a knight beside a bonfire and a Release button" width="460" height="1000" loading="lazy"></a>
         <a href="assets/pocket-2.jpg" data-caption="Release: cast it into the flames"><img src="assets/pocket-2.jpg" alt="Pocket Sanctuary release screen with a burden note over a bonfire" width="460" height="1000" loading="lazy"></a>
-        <a href="assets/pocket-3.jpg" data-caption="Rebuild: rest by the fire"><img src="assets/pocket-3.jpg" alt="Pocket Sanctuary rebuild screen with a resting message" width="460" height="1000" loading="lazy"></a>
+        <a href="assets/pocket-3.jpg" data-caption="Resolution: a calm close, resting by the fire"><img src="assets/pocket-3.jpg" alt="Pocket Sanctuary resolution screen with a resting message" width="460" height="1000" loading="lazy"></a>
       </div>
     </article>
   </section>
